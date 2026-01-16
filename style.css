@@ -1,0 +1,38 @@
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #ffe6f0;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.buttons {
+  position: relative;
+}
+
+a, button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.yes {
+  background: #ff4d88;
+  color: white;
+  text-decoration: none;
+}
+
+.no {
+  background: #555;
+  color: white;
+  position: absolute;
+}
